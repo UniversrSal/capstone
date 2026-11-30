@@ -1,6 +1,5 @@
 
-![top countries by usage index](notebooks/top_countries.png)
-Caption: After adjusting for working-age population, small, technologically advanced countries lead: Israel (7.2), Singapore (4.7), Australia (4.2), New Zealand (4.2) and South Korea (3.8). The United States drops to sixth at 3.7.
+
 
 ![GDP vs usage index](notebooks/gdp_vs_usage.png)
 Caption: Usage index rises with GDP per working-age person. The log-log slope is about 0.69, so a 1% higher GDP per working-age person goes with roughly 0.7% higher usage, matching the relationship Anthropic reports.
